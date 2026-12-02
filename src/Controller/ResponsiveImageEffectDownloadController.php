@@ -60,7 +60,7 @@ class ResponsiveImageEffectDownloadController extends FileDownloadController {
    * @param \Drupal\responsive_image_effect\Service\ResponsiveImageEffectService $responsiveImageEffectService
    *   A service with some useful functions on it.
    */
-  public function __construct(LockBackendInterface $lock, ImageFactory $image_factory, StreamWrapperManagerInterface $stream_wrapper_manager = NULL, ResponsiveImageEffectService $responsiveImageEffectService) {
+  public function __construct(LockBackendInterface $lock, ImageFactory $image_factory, ?StreamWrapperManagerInterface $stream_wrapper_manager = NULL, ResponsiveImageEffectService $responsiveImageEffectService) {
     parent::__construct($stream_wrapper_manager);
     $this->lock = $lock;
     $this->imageFactory = $image_factory;
